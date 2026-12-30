@@ -22,6 +22,7 @@ import io.microsphere.spring.cloud.client.discovery.autoconfigure.ReactiveDiscov
 import io.microsphere.spring.cloud.gateway.commons.annotation.ConditionalOnMicrosphereWebEndpointMappingEnabled;
 import io.microsphere.spring.cloud.gateway.server.webflux.annotation.ConditionalOnGatewayAvailable;
 import io.microsphere.spring.cloud.gateway.server.webflux.filter.WebEndpointMappingGlobalFilter;
+import io.microsphere.spring.web.metadata.WebEndpointMapping;
 import org.springframework.boot.autoconfigure.AutoConfigureAfter;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnBean;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
@@ -36,7 +37,7 @@ import org.springframework.context.annotation.Configuration;
 import static org.springframework.boot.autoconfigure.condition.SearchStrategy.CURRENT;
 
 /**
- * Gateway Auto-Configuration for {@link io.microsphere.spring.web.metadata.WebEndpointMapping}
+ * Gateway Auto-Configuration for {@link WebEndpointMapping}
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see WebEndpointMappingGlobalFilter

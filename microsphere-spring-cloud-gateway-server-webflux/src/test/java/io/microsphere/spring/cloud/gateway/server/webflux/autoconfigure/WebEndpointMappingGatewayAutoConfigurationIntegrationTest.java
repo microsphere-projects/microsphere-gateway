@@ -62,7 +62,7 @@ class WebEndpointMappingGatewayAutoConfigurationIntegrationTest {
     }
 
     void testRequestWebEndpointMappingGlobalFilter(String path, boolean withAttribute) {
-        MockServerWebExchange serverWebExchange = createServerWebbExchange(path);
+        MockServerWebExchange serverWebExchange = createServerWebExchange(path);
         if (withAttribute) {
             serverWebExchange.getAttributes().put(GATEWAY_REQUEST_URL_ATTR, serverWebExchange.getRequest().getURI());
         }
@@ -85,7 +85,7 @@ class WebEndpointMappingGatewayAutoConfigurationIntegrationTest {
         this.webEndpointMappingGlobalFilter.onApplicationEvent(event);
     }
 
-    MockServerWebExchange createServerWebbExchange(String path) {
+    MockServerWebExchange createServerWebExchange(String path) {
         MockServerHttpRequest request = get(path).build();
         return from(request);
     }

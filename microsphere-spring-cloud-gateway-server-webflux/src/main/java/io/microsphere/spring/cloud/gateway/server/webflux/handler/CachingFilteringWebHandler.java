@@ -40,7 +40,7 @@ import static org.springframework.core.annotation.AnnotationAwareOrderComparator
 
 /**
  * {@link FilteringWebHandler} extension class caches the {@link GlobalFilter GlobalFilters} and
- * the {@link GatewayFilter GatewayFilters} from the matched {@link Route Routes} when
+ * the {@link GatewayFilter GatewayFilters} from the matched {@link Route} instances when
  * {@link #handle(ServerWebExchange) handle} the request
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>

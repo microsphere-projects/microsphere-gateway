@@ -25,7 +25,6 @@ import org.springframework.core.env.PropertySource;
 import org.springframework.core.io.DefaultResourceLoader;
 import org.springframework.core.io.Resource;
 import org.springframework.mock.env.MockEnvironment;
-import org.springframework.web.bind.annotation.RequestMethod;
 
 import java.io.IOException;
 import java.util.HashMap;
@@ -44,6 +43,7 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.springframework.boot.context.properties.source.ConfigurationPropertySources.attach;
 import static org.springframework.web.bind.annotation.RequestMethod.GET;
 import static org.springframework.web.bind.annotation.RequestMethod.POST;
+import static org.springframework.web.bind.annotation.RequestMethod.values;
 
 /**
  * {@link ConfigUtils} Test
@@ -123,7 +123,7 @@ class ConfigUtilsTest {
 
         exclude = excludes.get(2);
         assertArrayEquals(ofArray("/test-3/abc/**"), exclude.getPatterns());
-        assertArrayEquals(RequestMethod.values(), exclude.getMethods());
+        assertArrayEquals(values(), exclude.getMethods());
         assertNull(exclude.getParams());
         assertSame(EMPTY_STRING_ARRAY, exclude.getHeaders());
         assertArrayEquals(ofArray("application/json"), exclude.getConsumes());
