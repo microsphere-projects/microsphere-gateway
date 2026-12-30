@@ -21,6 +21,7 @@ import io.microsphere.annotation.Nonnull;
 import io.microsphere.annotation.Nullable;
 import io.microsphere.logging.Logger;
 import io.microsphere.spring.cloud.gateway.commons.config.WebEndpointConfig;
+import io.microsphere.spring.cloud.gateway.commons.config.WebEndpointConfig.Mapping;
 import io.microsphere.spring.web.metadata.WebEndpointMapping;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.cloud.client.ServiceInstance;
@@ -181,9 +182,9 @@ public class WebEndpointMappingHandlerFilterFunction implements HandlerFilterFun
             return emptySet();
         }
 
-        List<WebEndpointConfig.Mapping> excludes = webEndpointConfig.getExcludes();
+        List<Mapping> excludes = webEndpointConfig.getExcludes();
         Set<RequestMappingInfo> requestMappingInfoSet = new HashSet<>(excludes.size());
-        for (WebEndpointConfig.Mapping exclude : excludes) {
+        for (Mapping exclude : excludes) {
             requestMappingInfoSet.add(buildRequestMappingInfo(exclude));
         }
         return requestMappingInfoSet;
@@ -220,7 +221,7 @@ public class WebEndpointMappingHandlerFilterFunction implements HandlerFilterFun
 
         if (isEmpty(requestMappingContexts)) {
             // No RequestMappingContext found
-            logger.trace("No RequestMappingContext was not found by route id['{}'] : {}", routeId, requestMappingContexts);
+            logger.trace("No RequestMappingContext was found by route id['{}'] : {}", routeId, requestMappingContexts);
             return null;
         }
 
@@ -281,7 +282,7 @@ public class WebEndpointMappingHandlerFilterFunction implements HandlerFilterFun
         }
     }
 
-    private static RequestMappingInfo buildRequestMappingInfo(WebEndpointConfig.Mapping mapping) {
+    private static RequestMappingInfo buildRequestMappingInfo(Mapping mapping) {
         return paths(mapping.getPatterns())
                 .methods(mapping.getMethods())
                 .params(mapping.getParams())

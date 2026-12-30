@@ -38,7 +38,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Conditional
  * @see ConditionalOnProperty
- * @see CommonsPropertyConstants#MICROSPHERE_GATEWAY_ENABLED_PROPERTY_NAME
+ * @see CommonsPropertyConstants#MICROSPHERE_WEB_ENDPOINT_MAPPING_ENABLED_PROPERTY_NAME
  * @since 1.0.0
  */
 @Retention(RUNTIME)

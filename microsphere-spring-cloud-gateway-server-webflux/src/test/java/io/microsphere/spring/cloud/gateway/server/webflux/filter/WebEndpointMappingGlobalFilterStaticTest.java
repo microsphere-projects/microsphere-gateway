@@ -29,7 +29,7 @@ import static java.net.URI.create;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * {@link WebEndpointMappingGlobalFilter} Static staff Test
+ * {@link WebEndpointMappingGlobalFilter} Static Methods Test
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see WebEndpointMappingGlobalFilter

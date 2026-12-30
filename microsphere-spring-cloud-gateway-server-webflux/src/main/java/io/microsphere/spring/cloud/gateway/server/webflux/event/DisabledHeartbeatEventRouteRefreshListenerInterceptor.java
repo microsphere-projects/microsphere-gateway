@@ -28,7 +28,7 @@ import org.springframework.context.ApplicationListener;
 import static io.microsphere.logging.LoggerFactory.getLogger;
 
 /**
- * The {@link ApplicationListenerInterceptor} class to disable {@link RouteRefreshListener RouteRefreshListeners'}
+ * The {@link ApplicationListenerInterceptor} class to disable {@link RouteRefreshListener}'s handling of
  * {@link HeartbeatEvent}
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>

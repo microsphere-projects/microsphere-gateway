@@ -23,7 +23,7 @@ import static io.microsphere.spring.cloud.gateway.commons.constants.CommonConsta
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * {@link CommonConstants}  Test
+ * {@link CommonConstants} Test
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see CommonConstants

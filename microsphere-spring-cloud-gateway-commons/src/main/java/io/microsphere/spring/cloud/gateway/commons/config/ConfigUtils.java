@@ -33,7 +33,7 @@ import static org.springframework.boot.context.properties.bind.Bindable.of;
 import static org.springframework.boot.context.properties.bind.Binder.get;
 
 /**
- * The utilities class for Configuration
+ * The utility class for Configuration
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see WebEndpointConfig
@@ -56,7 +56,7 @@ public abstract class ConfigUtils implements Utils {
      *
      * @param environment  the specified {@link Environment}
      * @param configPrefix the configuration prefix
-     * @return If the configuration is not present , return <code>null</code>
+     * @return If the configuration is not present, return <code>null</code>
      */
     @Nullable
     public static WebEndpointConfig getWebEndpointConfig(Environment environment, String configPrefix) {
@@ -68,7 +68,7 @@ public abstract class ConfigUtils implements Utils {
      * Get the {@link WebEndpointConfig} from the specified metadata
      *
      * @param metadata the specified {@link Map}
-     * @return If the configuration is not present , return <code>null</code>
+     * @return If the configuration is not present, return <code>null</code>
      */
     @Nullable
     public static WebEndpointConfig getWebEndpointConfig(Map<String, Object> metadata) {
