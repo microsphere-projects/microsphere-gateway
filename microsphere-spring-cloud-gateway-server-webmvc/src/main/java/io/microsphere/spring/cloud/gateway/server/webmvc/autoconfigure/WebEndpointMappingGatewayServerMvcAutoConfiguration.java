@@ -23,6 +23,7 @@ import io.microsphere.spring.cloud.gateway.commons.annotation.ConditionalOnMicro
 import io.microsphere.spring.cloud.gateway.server.webmvc.annotation.ConditionalOnGatewayServerMvcAvailable;
 import io.microsphere.spring.cloud.gateway.server.webmvc.annotation.ConditionalOnGatewayServerMvcEnabled;
 import io.microsphere.spring.cloud.gateway.server.webmvc.filter.WebEndpointMappingHandlerFilterFunction;
+import io.microsphere.spring.web.metadata.WebEndpointMapping;
 import org.springframework.boot.autoconfigure.AutoConfigureAfter;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnBean;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
@@ -57,7 +58,7 @@ import static io.microsphere.util.StringUtils.startsWith;
 import static java.util.stream.Collectors.toUnmodifiableList;
 
 /**
- * Gateway Server MVC Auto-Configuration for {@link io.microsphere.spring.web.metadata.WebEndpointMapping}
+ * Gateway Server MVC Auto-Configuration for {@link WebEndpointMapping}
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ConditionalOnGatewayServerMvcEnabled

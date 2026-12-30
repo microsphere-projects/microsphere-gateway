@@ -37,7 +37,7 @@ import static java.util.Collections.unmodifiableMap;
 import static org.springframework.cloud.gateway.config.GatewayProperties.PREFIX;
 
 /**
- * The utilities class for Gateway
+ * The utility class for Gateway
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
@@ -45,7 +45,7 @@ import static org.springframework.cloud.gateway.config.GatewayProperties.PREFIX;
 public abstract class GatewayUtils implements Utils {
 
     /**
-     * Get the flatten properties of {@link GatewayProperties} from the Spring {@link Environment}
+     * Get the flattened properties of {@link GatewayProperties} from the Spring {@link Environment}
      *
      * @param environment {@link ConfigurableEnvironment}
      * @return non-null
@@ -56,7 +56,7 @@ public abstract class GatewayUtils implements Utils {
     }
 
     /**
-     * Get the flatten properties of the specified {@link RouteDefinition} in the {@link GatewayProperties}
+     * Get the flattened properties of the specified {@link RouteDefinition} in the {@link GatewayProperties}
      * from the Spring {@link Environment}
      *
      * @param environment {@link ConfigurableEnvironment}
@@ -95,7 +95,7 @@ public abstract class GatewayUtils implements Utils {
     }
 
     /**
-     * Is the specified {@link RefreshRoutesResultEvent} success and the source is {@link RouteLocator}
+     * Whether the specified {@link RefreshRoutesResultEvent} is successful and its source is a {@link RouteLocator}
      *
      * @param event {@link RefreshRoutesResultEvent}
      * @return if success and the source is {@link RouteLocator}, return <code>true</code>, or <code>false</code>

@@ -33,7 +33,7 @@ public interface RouteConstants {
     String SCHEME = "we";
 
     /**
-     * The all services for mapping
+     * All services for mapping
      */
     String ALL_SERVICES = "all";
 

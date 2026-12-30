@@ -159,7 +159,7 @@ class WebEndpointMappingGlobalFilterTest {
         this.context.publishEvent(new ServiceInstancesChangedEvent(this.registration.getServiceId(), ofList(this.registration)));
         testHelloWorldEndpoint();
 
-        // To publish a EnvironmentChangeEvent
+        // To publish an EnvironmentChangeEvent
         this.context.publishEvent(new EnvironmentChangeEvent(emptySet()));
 
         ConfigurableEnvironment environment = this.context.getEnvironment();
@@ -168,7 +168,7 @@ class WebEndpointMappingGlobalFilterTest {
                 .map(key -> PREFIX + DOT + key)
                 .collect(toSet());
 
-        // To publish a EnvironmentChangeEvent
+        // To publish an EnvironmentChangeEvent
         this.context.publishEvent(new EnvironmentChangeEvent(keys));
         testHelloWorldEndpoint();
     }

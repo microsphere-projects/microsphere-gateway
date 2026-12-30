@@ -36,12 +36,12 @@ public interface CommonsPropertyConstants {
     String MICROSPHERE_GATEWAY_SPRING_CLOUD_PROPERTY_NAME_PREFIX = MICROSPHERE_SPRING_CLOUD_PROPERTY_NAME_PREFIX + "gateway.";
 
     /**
-     * The default value of Microsphere Gateway Spring Cloud Gateway enabled : "true"
+     * The default value of Microsphere Gateway enabled : "true"
      */
     String DEFAULT_MICROSPHERE_GATEWAY_ENABLED = "true";
 
     /**
-     * The property name of Microsphere Gateway Spring Cloud Gateway enabled : "microsphere.spring.cloud.gateway.enabled"
+     * The property name of Microsphere Gateway enabled : "microsphere.spring.cloud.gateway.enabled"
      */
     @ConfigurationProperty(
             type = boolean.class,

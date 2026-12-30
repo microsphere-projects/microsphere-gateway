@@ -98,7 +98,7 @@ import static org.springframework.util.StringUtils.commaDelimitedListToSet;
 import static org.springframework.web.reactive.result.method.RequestMappingInfo.paths;
 
 /**
- * {@link WebEndpointMapping}  {@link GlobalFilter}
+ * {@link WebEndpointMapping} {@link GlobalFilter}
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ReactiveLoadBalancerClientFilter
@@ -135,7 +135,7 @@ public class WebEndpointMappingGlobalFilter implements GlobalFilter, SmartApplic
         URI url = exchange.getAttribute(GATEWAY_REQUEST_URL_ATTR);
         if (isInvalidScheme(url)) {
             // NO Web-Endpoint scheme
-            logger.trace("The scheme of Gateway Request URL['{}'] is invalid ", url);
+            logger.trace("The scheme of Gateway Request URL['{}'] is invalid", url);
             return chain.filter(exchange);
         }
 
@@ -322,7 +322,7 @@ public class WebEndpointMappingGlobalFilter implements GlobalFilter, SmartApplic
 
         if (isEmpty(requestMappingContexts)) {
             // No RequestMappingContext found
-            logger.trace("No RequestMappingContext was not found by route id['{}'] : {}", routeId, requestMappingContexts);
+            logger.trace("No RequestMappingContext was found by route id['{}'] : {}", routeId, requestMappingContexts);
             return null;
         }
 

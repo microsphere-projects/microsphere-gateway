@@ -17,7 +17,6 @@
 
 package io.microsphere.spring.cloud.gateway.server.webmvc.autoconfigure;
 
-
 import io.microsphere.spring.boot.test.WebAutoConfigurationTest;
 import io.microsphere.spring.web.method.support.HandlerMethodInterceptor;
 import io.microsphere.spring.webmvc.annotation.EnableWebMvcExtension;

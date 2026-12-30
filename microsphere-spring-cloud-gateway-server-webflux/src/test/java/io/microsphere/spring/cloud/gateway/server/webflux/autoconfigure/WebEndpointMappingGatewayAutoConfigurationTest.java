@@ -17,7 +17,6 @@
 
 package io.microsphere.spring.cloud.gateway.server.webflux.autoconfigure;
 
-
 import io.microsphere.spring.boot.test.ReactiveWebAutoConfigurationTest;
 import io.microsphere.spring.web.method.support.HandlerMethodInterceptor;
 import io.microsphere.spring.webflux.annotation.EnableWebFluxExtension;
