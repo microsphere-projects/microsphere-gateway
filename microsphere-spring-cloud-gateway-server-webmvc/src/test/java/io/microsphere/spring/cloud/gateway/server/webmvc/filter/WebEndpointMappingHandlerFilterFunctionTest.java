@@ -50,6 +50,7 @@ import static io.microsphere.collection.Lists.ofList;
 import static io.microsphere.collection.Sets.ofSet;
 import static io.microsphere.spring.cloud.gateway.server.webmvc.constants.GatewayPropertyConstants.GATEWAY_ROUTES_PROPERTY_NAME_PREFIX;
 import static io.microsphere.spring.cloud.gateway.server.webmvc.filter.WebEndpointMappingHandlerSupplier.getWebEndpointMappingHandlerFilterFunction;
+import static java.net.URI.create;
 import static java.util.Collections.emptyList;
 import static java.util.Collections.emptySet;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -183,10 +184,10 @@ class WebEndpointMappingHandlerFilterFunctionTest {
         WebEndpointMappingHandlerFilterFunction function = getWebEndpointMappingHandlerFilterFunction(routeId);
         assertSame(emptySet(), function.buildExcludedRequestMappingInfoSet(new RouteProperties()));
 
-        URI uri = URI.create("we://test-app");
+        URI uri = create("we://test-app");
         assertEquals(ofSet("test-app"), function.getSubscribedServices(uri));
 
-        uri = URI.create("we://test-app-1");
+        uri = create("we://test-app-1");
         RouteProperties routeProperties = new RouteProperties();
         routeProperties.setUri(uri);
         assertTrue(function.buildRequestMappingContexts(routeProperties).isEmpty());

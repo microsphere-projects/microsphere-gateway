@@ -98,7 +98,7 @@ public abstract class GatewayUtils implements Utils {
      * Whether the specified {@link RefreshRoutesResultEvent} is successful and its source is a {@link RouteLocator}
      *
      * @param event {@link RefreshRoutesResultEvent}
-     * @return if success and the source is {@link RouteLocator}, return <code>true</code>, or <code>false</code>
+     * @return {@code true} if the event is successful and its source is a {@link RouteLocator}, otherwise {@code false}
      */
     public static boolean isSuccessRouteLocatorEvent(RefreshRoutesResultEvent event) {
         return event != null && event.isSuccess() && (event.getSource() instanceof RouteLocator);
