@@ -56,7 +56,7 @@ public abstract class ConfigUtils implements Utils {
      *
      * @param environment  the specified {@link Environment}
      * @param configPrefix the configuration prefix
-     * @return If the configuration is not present, return <code>null</code>
+     * @return the configuration, or {@code null} if it is not present
      */
     @Nullable
     public static WebEndpointConfig getWebEndpointConfig(Environment environment, String configPrefix) {
@@ -68,7 +68,7 @@ public abstract class ConfigUtils implements Utils {
      * Get the {@link WebEndpointConfig} from the specified metadata
      *
      * @param metadata the specified {@link Map}
-     * @return If the configuration is not present, return <code>null</code>
+     * @return the configuration, or {@code null} if it is not present
      */
     @Nullable
     public static WebEndpointConfig getWebEndpointConfig(Map<String, Object> metadata) {
